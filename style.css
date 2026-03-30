@@ -1,0 +1,70 @@
+h1 {
+  color: rgb(122, 0, 0);
+  background-color: orange;
+}
+
+h2 {
+  color: blue;
+}
+
+body {
+  background-color: bisque;
+}
+
+h1 {
+  color: darkgreen;
+}
+
+#main-title {
+  color: blueviolet;
+}
+
+/* 400 lines of css */
+
+h1 {
+  color: aquamarine;
+}
+
+/* 
+Specificity order
+1. by ID
+2. by class
+3. by tag
+*/
+
+
+#main-title {
+  display: block;
+  /* visibility: hidden; */
+}
+
+.container {
+  background-color: darkcyan;
+}
+
+#movie-section ul li {
+  color: brown;
+}
+
+.title {
+  text-align: center;
+}
+
+.section-title {
+  text-decoration: underline;
+  text-shadow: 5px 2px 4px #1C6EA4;
+}
+
+#movie-section {
+  /* border-style: solid;
+  border-width: 4px;
+  border-color: blueviolet; */
+
+  border: solid 4px rgb(79, 32, 124);
+
+  /* padding-top: 30px; */
+  padding: 30px 20px;
+
+  margin-left: 20px;
+
+}
